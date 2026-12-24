@@ -1,0 +1,53 @@
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*_credentials.json
+
+# Python environments and caches
+.venv*/
+venv*/
+.venvs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Private data and runtime records
+data/
+reports/
+models/*
+!models/*.py
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.log
+*.csv
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+
+# Release audit and backup files
+.release-audit/
+*.backup*
+*.bak
+*.zip
+*.pyz
+*.dmg
+*.tar
+*.gz
+
+# Local development settings
+.DS_Store
+.vscode/
+.idea/

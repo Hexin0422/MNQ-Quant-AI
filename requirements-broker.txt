@@ -1,0 +1,2 @@
+# Install the official IBKR Python API 10.50.2 separately.
+protobuf==5.29.5
